@@ -2026,3 +2026,75 @@ body .container span {
         justify-content: center;
     }
 }
+
+
+
+
+/* Chỉnh chữ trong dropdown user */
+.user-dropdown-item {
+    font-size: 13px !important;  /* Hoặc 12px, 11px tùy ý */
+}
+
+/* Chỉnh chữ trong footer */
+.quick-menu .item a {
+    font-size: 13px !important;
+}
+
+/* Chỉnh icon đăng nhập */
+#login-btn i {
+    font-size: 20px !important;  /* Giảm kích thước icon */
+}
+
+/* 1. Dropdown user - các nút ngang hàng */
+.user-dropdown-item {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    padding: 8px 20px !important;
+    font-size: 13px !important;
+    white-space: nowrap !important;
+    text-decoration: none !important;
+    color: #fffafa !important;
+}
+
+/* 2. Icon và chữ ngang hàng */
+.user-dropdown-item i {
+    width: 20px !important;
+    text-align: center !important;
+    font-size: 14px !important;
+}
+
+/* 3. Username ngang hàng */
+#dropdown-username {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+}
+
+#dropdown-username-text {
+    font-size: 13px !important;
+    font-weight: 600 !important;
+}
+
+/* 4. Divider */
+.user-dropdown-divider {
+    border-top: 1px solid #ffc5c5 !important;
+    margin: 5px 10px !important;
+}
+
+/* 5. Hover effect */
+.user-dropdown-item:hover {
+    background: #f5f5f5 !important;
+}
+
+/* 6. Responsive */
+@media (max-width: 768px) {
+    .user-dropdown-item {
+        font-size: 12px !important;
+        padding: 6px 16px !important;
+    }
+}
+
+
+
+
